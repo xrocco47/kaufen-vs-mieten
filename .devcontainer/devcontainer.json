@@ -1,6 +1,10 @@
 {
-	"name": "Python 3.11 with Jupyter and PDF Preview",
-	"image": "mcr.microsoft.com/devcontainers/python:3.11",
+	"name": "Kaufen vs. Mieten – Python 3.11 + PostgreSQL",
+	"dockerComposeFile": "docker-compose.yml",
+	"service": "app",
+	"workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+
+	"forwardPorts": [5432],
 
 	"customizations": {
 		"vscode": {
@@ -15,7 +19,9 @@
 				"github.copilot",
 				"github.copilot-chat",
 				"mechatroner.rainbow-csv",
-				"analytic-signal.preview-html"
+				"analytic-signal.preview-html",
+				"mtxr.sqltools",
+				"mtxr.sqltools-driver-pg"
 			],
 			"settings": {
 				"workbench.colorTheme": "Default Dark+",

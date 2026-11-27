@@ -1,2 +1,9 @@
 # Ignore all .docx - files
 *.docx
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# lokale Test-Datenbank (SQLite) – im Projekt wird PostgreSQL verwendet
+*.db
